@@ -1,0 +1,83 @@
+/*
+Theme Name: My First Theme
+Author: Rafiqul Islam
+Version: 1.0
+*/
+
+/*Basic style*/
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.site-header, .site-footer{
+    text-align: center;
+    padding: 20px;
+    background: #f4f4f4;
+}
+
+.content-area{
+    width: 80%;
+    margin: 40px auto;
+}
+
+
+.navbar-nav .nav-link {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+.navbar-nav .nav-link:hover {
+    color: #e91e63;
+}
+.dropdown-menu a {
+    color: #333;
+}
+.dropdown-menu a:hover {
+    color: #e91e63;
+}
+
+
+/* Desktop: menu horizontal & center (handled by Bootstrap mx-auto) */
+
+/* Mobile: left-aligned menu */
+@media (max-width: 991px) { /* lg breakpoint */
+    #mainNav {
+        justify-content: flex-start; /* left-align the collapse container */
+    }
+    #mainNav .navbar-nav {
+        width: 100%;           /* full width mobile menu */
+        flex-direction: column; /* vertical menu */
+        text-align: left;      /* left text */
+    }
+    #mainNav .navbar-nav .nav-item {
+        margin-left: 0;        /* remove any auto margin */
+        margin-bottom: 10px;   /* spacing between items */
+    }
+}
+
+
+.hero-home {
+    background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+                url('../images/home-hero.jpg') center/cover;
+    padding: 140px 0;
+}
+
+.min-vh-75 {
+    min-height: 75vh;
+}
+
+
+.hero-single {
+    padding: 100px 0;
+}
+
+.min-vh-50 {
+    min-height: 50vh;
+}
+
+
+
+
+
